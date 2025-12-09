@@ -3,7 +3,7 @@ import React from 'react'
 const Lighting = () => {
   return (
     <>
-    <ambientLight intensity={2} />
+    <ambientLight intensity={0.5} />
 
     <directionalLight
     castShadow
