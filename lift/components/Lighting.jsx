@@ -31,7 +31,7 @@ const Lighting = () => {
               r: new THREE.Color(nextColor).r,
               g: new THREE.Color(nextColor).g,
               b: new THREE.Color(nextColor).b,
-              duration: 5.5,
+              duration: 10.5,
               ease: "power1.inOut", 
 
               onComplete: () => {
@@ -39,7 +39,7 @@ const Lighting = () => {
                   setColorIndex(nextIndex);
               }
           });
-      }, 5000); 
+      }, 10000); 
 
       return () => clearInterval(intervalId);
   }, [colorIndex]); 

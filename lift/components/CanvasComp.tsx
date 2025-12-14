@@ -3,6 +3,7 @@ import { Canvas } from '@react-three/fiber'
 import Experience from './Experience'
 import Lighting from './Lighting'
 import { OrbitControls } from '@react-three/drei'
+import Header from './Header'
 
 
 
@@ -20,6 +21,11 @@ const CanvasComp = () => {
         
            <Experience />
         </Canvas>
+
+        <div className='absolute top-0 left-0 w-full h-[80%]'>
+
+            <Header />
+        </div>
         
       </>
   )
