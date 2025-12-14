@@ -12,6 +12,7 @@ const Lighting = () => {
     shadow-mapSize-width={2048}
     shadow-mapSize-height={2048}
     shadow-bias={-0.0001}
+    color = {'blue'}
   />
 
    <pointLight
