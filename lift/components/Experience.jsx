@@ -1,6 +1,6 @@
 import { Stars, useGLTF } from "@react-three/drei"
-import { useThree } from "@react-three/fiber";
-import { useEffect } from "react";
+import { useFrame, useThree } from "@react-three/fiber";
+import { useEffect, useRef } from "react";
 import * as THREE from 'three'
 
 
@@ -11,6 +11,15 @@ const Experience = () => {
 
     const cockpit = useGLTF('./cockpit.glb');
 
+  // moving simulation
+  const starRef = useRef();
+
+  useFrame((state, delta) => {
+     if(starRef.current) {
+      starRef.current.position.z += 0.5 * delta;
+     }
+  })
+  
 
 
    useEffect(() => {
@@ -39,7 +48,7 @@ const Experience = () => {
 
   return (
      <>
-  <Stars radius={100} depth={50} count={8000} factor={4} saturation={0} fade speed={1} />
+  <Stars ref = {starRef} radius={100} depth={50} count={8000} factor={4} saturation={0} fade speed={1} />
        <primitive object={cockpit.scene} />
      </>
   )

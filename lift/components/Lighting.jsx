@@ -5,7 +5,7 @@ import gsap from 'gsap'
 
 const Lighting = () => {
    
-  const colors = ['yellow', 'orange', 'black'];
+  const colors = ['#FFE52A', 'orange', 'black', '#DE1A58'];
 
   const ambientLightRef = useRef(null);
 
@@ -14,6 +14,8 @@ const Lighting = () => {
   
   
   const [colorIndex, setColorIndex] = useState(0);
+
+
 
 
   useEffect(() => {
@@ -52,7 +54,7 @@ const Lighting = () => {
 
   return (
     <>
-    <ambientLight ref={ambientLightRef} intensity={0.3}  />
+    <ambientLight ref={ambientLightRef} intensity={0.5}  />
 
     <directionalLight
     castShadow
