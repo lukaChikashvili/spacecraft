@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-, "components/Experience.jsx"  ],
+, "components/Experience.jsx", "components/Lighting.jsx"  ],
   "exclude": ["node_modules"]
 }

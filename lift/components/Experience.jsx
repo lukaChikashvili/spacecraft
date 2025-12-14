@@ -18,12 +18,14 @@ const Experience = () => {
             if((child ).isMesh) {
               if(child.name === "windows_glass_0") {
                 const glassMaterial = new THREE.MeshPhysicalMaterial({
-                  roughness: 0,
-                  color: 0x223344,
-                  metalness: 0.1,
+                  roughness: 0.05,
+                  metalness: 0.0,
+                  color: new THREE.Color(0x556677),
                   transparent: true,
-                  opacity: 0.2,
-                  transmission: 0.8,
+                  opacity: 0.2, 
+                  transmission: 1.0, 
+                  ior: 1.5, 
+                  reflectivity: 1.0, 
                   depthWrite: false,
                 });
 
