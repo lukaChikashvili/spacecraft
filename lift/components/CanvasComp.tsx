@@ -13,8 +13,9 @@ const CanvasComp = () => {
      <>
        
         <Canvas  shadows
-      camera={{ position: [-0.046, 1.691, -2.075], fov: 35 }}>
-      <OrbitControls makeDefault target={[0, 0.5, 0]} />
+      camera={{ position: [0.01730093689642824, 0.051869603096769204, 
+        -0.6365422384981327], fov: 35 }}>
+     
           <Lighting />
            <Experience />
         </Canvas>
