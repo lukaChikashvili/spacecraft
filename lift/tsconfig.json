@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-, "components/Experience.jsx", "components/Lighting.jsx"  ],
+, "components/Experience.tsx", "components/Lighting.jsx", "components/CanvasComp.tsx"  ],
   "exclude": ["node_modules"]
 }

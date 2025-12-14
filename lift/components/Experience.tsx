@@ -1,7 +1,10 @@
 import { Stars, useGLTF } from "@react-three/drei"
 import { useFrame, useThree } from "@react-three/fiber";
+import { TurborepoAccessTraceResult } from "next/dist/build/turborepo-access-trace";
 import { useEffect, useRef } from "react";
 import * as THREE from 'three'
+import Asteroids from "./Asteroids";
+
 
 
 
@@ -12,7 +15,7 @@ const Experience = () => {
     const cockpit = useGLTF('./cockpit.glb');
 
   // moving simulation
-  const starRef = useRef();
+  const starRef = useRef(null);
 
   useFrame((state, delta) => {
      if(starRef.current) {
@@ -24,7 +27,7 @@ const Experience = () => {
 
    useEffect(() => {
           cockpit.scene.traverse((child) => {
-            if((child ).isMesh) {
+            if((child as THREE.Mesh).isMesh) {
               if(child.name === "windows_glass_0") {
                 const glassMaterial = new THREE.MeshPhysicalMaterial({
                   roughness: 0.05,
@@ -48,8 +51,12 @@ const Experience = () => {
 
   return (
      <>
+    
+  <Asteroids />
   <Stars ref = {starRef} radius={100} depth={50} count={8000} factor={4} saturation={0} fade speed={1} />
        <primitive object={cockpit.scene} />
+
+       
      </>
   )
 }

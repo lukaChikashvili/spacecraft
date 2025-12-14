@@ -5,7 +5,7 @@ import gsap from 'gsap'
 
 const Lighting = () => {
    
-  const colors = ['#FFE52A', 'orange', 'black', '#DE1A58'];
+  const colors = ['#3B4953', 'orange', 'black', '#DE1A58'];
 
   const ambientLightRef = useRef(null);
 
