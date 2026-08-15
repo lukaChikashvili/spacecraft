@@ -11,7 +11,7 @@ const Header = () => {
      setIsOpen(!isOpen);
     }
   return (
-    <div className='w-full px-12 py-4  bg-transparent flex items-center justify-between'>
+    <div className='relative w-full px-12 py-4  bg-transparent flex items-center justify-between'>
          <div>
 
 
